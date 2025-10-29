@@ -1,5 +1,6 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
+client_secret_1079884405280-e2l21jqojbrj7lc282gba623eqkfequp.apps.googleusercontent.com.json
 # dependencies
 /node_modules
 
